@@ -1,38 +1,33 @@
 # Infrastructure Defect Classifier
 
-نظام ويب لكشف وتصنيف عيوب البنية التحتية.
+A web system that detects and classifies infrastructure defects.
 
-ترفع صورة لطريق أو رصيف أو منشأة، والنظام يحللها ويعطيك نوع العيب ودرجة الخطورة وتوصية الإصلاح، مع سجل للتقارير ولوحة متابعة.
+Upload a photo of a road, sidewalk, or structure. The system analyzes it and returns the defect type, severity, and a repair recommendation, with a report history and a follow-up view.
 
-**الموقع الحي:** [https://classitier.fwh.is](https://classitier.fwh.is/)
+**Live demo:** [https://classitier.fwh.is](https://classitier.fwh.is/)
 
 ---
 
-## فكرة المشروع
+## Idea
 
-تسريع كشف العيوب في الطرق والرصيف والمنشآت عن طريق رفع صورة وتقرير فوري، بدل الكشف اليدوي فقط.
+Speed up defect detection on roads, sidewalks, and facilities by uploading a photo and getting an instant report, instead of relying only on manual inspection.
 
-## المميزات
+## Features
 
-- رفع صورة وتحليلها
-- تصنيف نوع العيب ودرجة الخطورة
-- نسبة الثقة
-- توصية الإصلاح
-- سجل بالتقارير السابقة
+- Image upload and analysis
+- Defect type and severity classification
+- Confidence score
+- Repair recommendation
+- History of previous reports
 
-## التقنيات
+## Tech stack
 
 - PHP
 - MySQL
 - Bootstrap 5
 
-## هيكلة العمل
+## Setup
 
-1. رفع الملفات على خادم يدعم PHP و MySQL
-2. إنشاء قاعدة البيانات وربط الاتصال
-3. فتح `index.php` من المتصفح
-
-## المطور
-
-**عبدالمجيد محمد أحمد عسيري**  
-[LinkedIn](https://www.linkedin.com/in/abdulmjeed-asiri-b82980291)
+1. Upload the files to a server that supports PHP and MySQL
+2. Create the database and configure the connection
+3. Open `index.php` in the browser
